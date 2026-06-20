@@ -4,6 +4,7 @@
   "description": "",
   "license": "ISC",
   "author": "illia",
+  "homepage": "https://github.com/Illia-pro2025/parcel-project",
   "type": "commonjs",
   "scripts": {
     "deploy": "gh-pages -d dist",
