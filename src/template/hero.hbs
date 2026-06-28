@@ -1,0 +1,8 @@
+{{#each this}}
+  <div class="hero-card">
+    <h2 class="hero-name">{{hero}}</h2>
+    <p class="hero-weapon">Weapon: {{weapon}}</p>
+    <p class="hero-skills">Skills: {{#each skills}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>
+    <img src="{{img}}" alt="{{hero}}" class="hero-image" />
+  </div>
+{{/each}}
